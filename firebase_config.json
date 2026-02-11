@@ -1,0 +1,10 @@
+{
+  "databaseURL": "https://exodusgost-default-rtdb.firebaseio.com",
+  "projectId": "exodusgost",
+  "storageBucket": "exodusgost.firebasestorage.app",
+  "serviceAccountEmail": "firebase-adminsdk-fbsvc@exodusgost.iam.gserviceaccount.com",
+  "apiKey": "AIzaSyD9sxvjfuRfWW_9tw_W0cRHCefJ7uboUdM",
+  "authDomain": "exodusgost.firebaseapp.com",
+  "messagingSenderId": "628375746708",
+  "appId": "1:628375746708:web:e6af6810e4ed87ef0a1c81"
+}
